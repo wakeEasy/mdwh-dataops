@@ -1,3 +1,4 @@
+[![Build Status](https://dev.azure.com/dftestsub/oz-dftest-proj/_apis/build/status/mdwdo-park-cd-release?repoName=wakeEasy%2Fmdwh-dataops&branchName=master)](https://dev.azure.com/dftestsub/oz-dftest-proj/_build/latest?definitionId=5&repoName=wakeEasy%2Fmdwh-dataops&branchName=master)
 ---
 page_type: sample
 languages:
@@ -9,7 +10,6 @@ products:
 - Azure-Data-Lake-Gen2
 description: "Code samples showcasing how to apply DevOps concepts to the Modern Data Warehouse Architecture leveraging different Azure Data Technologies."
 ---
-[![Build Status](https://dev.azure.com/dftestsub/oz-dftest-proj/_apis/build/status/mdwdo-park-cd-release?repoName=wakeEasy%2Fmdwh-dataops&branchName=master)](https://dev.azure.com/dftestsub/oz-dftest-proj/_build/latest?definitionId=5&repoName=wakeEasy%2Fmdwh-dataops&branchName=master)
 
 # DataOps for the Modern Data Warehouse
 
