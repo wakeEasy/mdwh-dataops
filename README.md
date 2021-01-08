@@ -1,4 +1,4 @@
-https://dev.azure.com/dftestsub/oz-dftest-proj/_apis/build/status/mdwdo-park-cd-release?repoName=wakeEasy%2Fmdwh-dataops&branchName=master
+[![Build Status](https://dev.azure.com/dftestsub/oz-dftest-proj/_apis/build/status/mdwdo-park-cd-release?repoName=wakeEasy%2Fmdwh-dataops&branchName=master)](https://dev.azure.com/dftestsub/oz-dftest-proj/_build/latest?definitionId=5&repoName=wakeEasy%2Fmdwh-dataops&branchName=master)
 ---
 page_type: sample
 languages:
